@@ -154,13 +154,13 @@ footer{background:#fff;border-top:1px solid var(--ln)}footer b{color:#12142b!imp
 @media(max-width:560px){#fs .cb span,#fs small{display:none}#fs .cb{padding:8px 9px}#fs .fc{padding:8px 12px}#fs{gap:6px}}</style><style>.pr{display:block!important}.pr>div{width:auto!important}.pr .btn{display:flex!important;width:auto!important;margin-top:8px;justify-content:center}.acc,.acc .in,.ab{min-width:0;box-sizing:border-box}</style><style>.pr .btn{padding:10px 8px!important;width:100%!important;box-sizing:border-box!important;max-width:100%;white-space:nowrap;margin-inline:0!important}.ab{overflow:hidden}.chs{flex-wrap:wrap!important;overflow:visible!important}#fs .chs,#fs{overflow-x:auto}</style><style>.ab .pr{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;margin:0!important}.ab .pr .btn{position:static!important;transform:none!important;margin:8px 0 0!important;width:100%!important;left:auto!important;right:auto!important;inset:auto!important}.ab .pr>div{width:100%!important}</style><style>.cut{clip-path:none!important}.acc .in{height:100%}.ab{flex:1;display:flex!important;flex-direction:column;padding:16px 16px 18px!important;overflow:visible!important}.ab h4{min-height:2.6em}.ab .pr{display:block!important;margin-top:auto;padding-top:6px}.ab>.btn{display:flex!important;align-items:center;justify-content:center;width:100%!important;box-sizing:border-box!important;margin:18px 0 0!important;padding:12px 10px!important;position:static!important;transform:none!important;white-space:nowrap}.g4{align-items:stretch}</style><style id="mo">
 html{scroll-behavior:smooth}
 .sec{scroll-margin-top:84px}
-.mb{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--ln);background:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer;margin-inline-end:10px;transition:transform .2s ease,background .2s}
+.mb{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--ln);background:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer;margin:0;transition:transform .2s ease,background .2s}
 .mb i{display:block;width:20px;height:2.5px;border-radius:2px;background:#5a4fd6}
 .mb:hover{background:#f4f1ff}.mb:active{transform:scale(.94)}
 .nav{align-items:center}
 #sbo{position:fixed;inset:0;background:rgba(20,16,47,.42);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;z-index:40}
-#sb{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(300px,82vw);background:#fff;z-index:41;padding:18px 16px;box-shadow:0 0 40px rgba(60,40,160,.25);transform:translateX(100%);visibility:hidden;transition:transform .32s cubic-bezier(.22,.8,.3,1),visibility 0s .32s;display:flex;flex-direction:column;gap:6px;will-change:transform}
-[dir=ltr] #sb{transform:translateX(-100%)}
+#sb{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(300px,82vw);background:#fff;z-index:41;padding:18px 16px;box-shadow:0 0 40px rgba(60,40,160,.25);transform:translateX(-100%);visibility:hidden;transition:transform .32s cubic-bezier(.22,.8,.3,1),visibility 0s .32s;display:flex;flex-direction:column;gap:6px;will-change:transform}
+[dir=ltr] #sb{transform:translateX(100%)}
 .sbo #sbo{opacity:1;visibility:visible;transition:opacity .3s ease}
 .sbo #sb,[dir=ltr].sbo #sb{transform:none;visibility:visible;transition:transform .32s cubic-bezier(.22,.8,.3,1)}
 .sbh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:20px;color:#14102f}
@@ -174,7 +174,7 @@ html{scroll-behavior:smooth}
 .cat:hover{transform:translateY(-4px)}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s cubic-bezier(.22,.8,.3,1)}
 .js .rv.in{opacity:1;transform:none}
-@media(max-width:560px){.mb{width:40px;height:40px;margin-inline-end:6px}}
+@media(max-width:560px){.mb{width:40px;height:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important;animation-duration:.01ms!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head><body>
@@ -193,9 +193,9 @@ html{scroll-behavior:smooth}
 </defs></svg>
 <div class="hud"><div class="wrap"><span><i></i>متصل الآن: 128 لاعب</span><span>LVL 80 &nbsp;|&nbsp; AXEL SHOP</span></div></div>
 <header><div class="wrap nav">
-<button class="mb" id="mb" aria-label="القائمة" aria-expanded="false" aria-controls="sb"><i></i><i></i><i></i></button><a class="logo" href="#" dir="ltr" style="flex-direction:row-reverse"><svg class="lmk" width="44" height="44" viewBox="0 0 100 100"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5cff"/><stop offset="1" stop-color="#3f6df0"/></linearGradient></defs><rect width="100" height="100" rx="26" fill="url(#gl)"/><path fill="#fff" fill-rule="evenodd" transform="translate(15 12) scale(.7)" d="M50 14L84 88H66L59 71H41L34 88H16Z M50 40L45 57H55Z"/><circle cx="78" cy="24" r="7" fill="none" stroke="#ff9a1a" stroke-width="3"/><circle cx="78" cy="24" r="2" fill="#ff9a1a"/></svg><span class="lt"><span class="la" dir="rtl">متجر أكسل</span><span class="le">AXEL <b>SHOP</b></span></span></a>
+<a class="logo" href="#" dir="ltr" style="flex-direction:row-reverse"><svg class="lmk" width="44" height="44" viewBox="0 0 100 100"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5cff"/><stop offset="1" stop-color="#3f6df0"/></linearGradient></defs><rect width="100" height="100" rx="26" fill="url(#gl)"/><path fill="#fff" fill-rule="evenodd" transform="translate(15 12) scale(.7)" d="M50 14L84 88H66L59 71H41L34 88H16Z M50 40L45 57H55Z"/><circle cx="78" cy="24" r="7" fill="none" stroke="#ff9a1a" stroke-width="3"/><circle cx="78" cy="24" r="2" fill="#ff9a1a"/></svg><span class="lt"><span class="la" dir="rtl">متجر أكسل</span><span class="le">AXEL <b>SHOP</b></span></span></a>
 <nav class="links"><a class="on" href="#">الرئيسية</a><a href="#cats">الأقسام</a><a href="#accs">الحسابات</a><a href="#how">المهمة</a><a href="#rev">آراء</a></nav>
-<div style="display:flex;gap:8px"><div class="curh" id="curh"></div><button class="tg2" id="lg">EN</button><a class="btn" href="https://wa.me/201507289509" target="_blank" rel="noopener">واتساب</a></div></div></header>
+<div style="display:flex;gap:8px"><div class="curh" id="curh"></div><button class="tg2" id="lg">EN</button><button class="mb" id="mb" aria-label="القائمة" aria-expanded="false" aria-controls="sb"><i></i><i></i><i></i></button></div></div></header>
 
 <div id="sbo"></div><aside id="sb" aria-hidden="true"><div class="sbh"><b data-ar="الأقسام" data-en="Menu">الأقسام</b><button id="sbx" aria-label="close">&times;</button></div>
 <a href="#accs"><svg width="22" height="22"><use href="#cross"/></svg><span data-ar="الحسابات" data-en="Accounts">الحسابات</span></a>
