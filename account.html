@@ -1,0 +1,68 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AXEL SHOP | متجر أكسل</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--bg:#f6f7ff;--ln:#e4e6f7;--tx:#12142b;--mu:#6a6f8f;--p:#7b4df0;--b:#3f6df0;--o:#ff9a1a}
+body{background:var(--bg);color:var(--tx);font-family:Tajawal,sans-serif;min-height:100vh}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+header{background:#fff;border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);font-weight:800;line-height:1.1}
+.brand small{display:block;font:800 13px Tajawal;letter-spacing:2px;color:var(--p)}
+.tg{border:1px solid var(--ln);background:#fff;border-radius:12px;padding:8px 14px;font:700 14px Tajawal;cursor:pointer;color:var(--tx)}
+.back{display:inline-flex;align-items:center;gap:8px;margin:22px 0 14px;color:var(--p);font-weight:800;text-decoration:none;font-size:16px}
+.card{background:#fff;border:1.5px solid #d9d3ff;border-radius:24px;box-shadow:0 10px 30px rgba(80,60,200,.10);overflow:hidden}
+.hero{position:relative;background:#14102f;cursor:zoom-in;aspect-ratio:1280/575}
+.hero img{display:block;width:100%;height:100%;object-fit:cover}
+.lv{position:absolute;bottom:12px;left:12px;background:linear-gradient(135deg,#ffb83d,#ff8a00);color:#fff;font-weight:800;font-size:16px;padding:5px 16px;border-radius:10px}
+.info{padding:22px 22px 26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+h1{font-size:30px;font-weight:800}
+.tags{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.tag{background:#f0edff;color:var(--p);padding:5px 14px;border-radius:999px;font-weight:700;font-size:14px}
+.price{font-size:36px;font-weight:800;color:var(--p);text-align:end}
+.price small{display:block;font-size:13px;color:var(--mu);font-weight:500}
+.cur{display:flex;gap:6px;margin-top:6px;justify-content:flex-end}
+.cur button{border:1px solid var(--ln);background:#fff;border-radius:10px;padding:5px 12px;font:700 13px Tajawal;cursor:pointer}
+.cur button.on{background:linear-gradient(135deg,#8a5cff,#3f6df0);color:#fff;border-color:transparent}
+.wa{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:14px 30px;border-radius:16px;box-shadow:0 10px 26px rgba(37,211,102,.35)}
+.act{width:100%;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.note{color:var(--mu);font-size:14px}
+h2{font-size:22px;font-weight:800;margin:30px 0 12px}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.gal .it{border-radius:16px;overflow:hidden;background:#14102f;aspect-ratio:16/9;cursor:zoom-in}
+.gal .it img{width:100%;height:100%;object-fit:cover;display:block}
+.gal .ph{border:2px dashed #cfc8ff;border-radius:16px;aspect-ratio:16/9;display:grid;place-items:center;color:var(--mu);font-weight:700;background:#fbfaff;text-align:center;padding:10px}
+@media(max-width:640px){.gal{grid-template-columns:1fr}h1{font-size:24px}.price{text-align:start;font-size:30px}.cur{justify-content:flex-start}}
+#lb{position:fixed;inset:0;z-index:99;background:rgba(15,12,40,.9);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s;padding:14px}
+#lb.on{opacity:1;pointer-events:auto}#lb img{max-width:100%;max-height:92vh;border-radius:12px}
+footer{padding:30px 0 40px;color:var(--mu);font-size:13px;text-align:center}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="./"><svg width="40" height="40" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5cff"/><stop offset="1" stop-color="#3f6df0"/></linearGradient></defs><rect width="100" height="100" rx="26" fill="url(#g)"/><path fill="#fff" fill-rule="evenodd" transform="translate(15 12) scale(.7)" d="M50 14L84 88H66L59 71H41L34 88H16Z M50 40L45 57H55Z"/><circle cx="78" cy="24" r="7" fill="none" stroke="#ff9a1a" stroke-width="3"/><circle cx="78" cy="24" r="2" fill="#ff9a1a"/></svg><span>متجر أكسل<small>AXEL SHOP</small></span></a><button class="tg" id="lg">EN</button></div></header>
+<main class="wrap"><a class="back" id="back" href="./#accs">&rarr; <span id="bt">رجوع للحسابات</span></a><div id="app"></div></main>
+<footer>AXEL SHOP | متجر أكسل</footer>
+<div id="lb"><img alt=""></div>
+<script>document.write('<script src="assets/acc'+(parseInt(new URLSearchParams(location.search).get("id"))||1)+'.js"><\/script>')</script>
+<script>
+var ACC={
+1:{ar:"حساب نوادر وحرق",en:"Rares & Burn Account",lv:82,ta:"نوادر وحرق",te:"Rares & Burn",usd:550,more:[]},
+2:{ar:"حساب فاير 7.8.9",en:"Fire 7.8.9 Account",lv:83,ta:"فاير",te:"Fire",usd:980,more:[]},
+3:{ar:"حساب فاير 7.8 فقط",en:"Fire 7.8 Only",lv:61,ta:"فاير",te:"Fire",usd:330,more:[]},
+4:{ar:"حساب اقتصادي",en:"Budget Account",lv:70,ta:"اقتصادي",te:"Budget",usd:105,more:[]},
+5:{ar:"حساب حرق ونوادر",en:"Burn & Rares Account",lv:80,ta:"نوادر وحرق",te:"Rares & Burn",usd:420,more:[]},
+6:{ar:"حساب فاير 8 لليوم",en:"Fire 8 Today",lv:84,ta:"فاير",te:"Fire",usd:750,more:[]}};
+var T={ar:{back:"رجوع للحسابات",lvl:"المستوى",wa:"اطلب على واتساب",note:"الشراء بوسيط مضمون: فلوسك عند الوسيط لحد ما تستلم وتتأكد.",more:"صور إضافية",soon:"هتتضاف صور تانية قريبًا",nf:"الحساب ده مش موجود.",px:"السعر",egp:"ج.م",msg:"أهلا، عايز أسأل عن "},en:{back:"Back to accounts",lvl:"Level",wa:"Order on WhatsApp",note:"Buy with a trusted middleman: your money stays with the middleman until you receive and check the account.",more:"More images",soon:"More images coming soon",nf:"This account was not found.",px:"Price",egp:"EGP",msg:"Hi, I want to ask about "}};
+var L=localStorage.getItem('axellang2')||'ar',CUR=localStorage.getItem('axelcur')||'EGP',RATE=56;
+var id=+(new URLSearchParams(location.search).get('id')),a=ACC[id];
+function money(){if(CUR=='USD')return '$'+a.usd;var e=Math.round(a.usd*RATE).toLocaleString('en-US');return L=='en'?'EGP '+e:e+' ج.م'}
+function draw(){var t=T[L],en=L=='en';document.documentElement.lang=L;document.documentElement.dir=en?'ltr':'rtl';document.getElementById('lg').textContent=en?'AR':'EN';document.getElementById('bt').textContent=t.back;document.querySelector('.back').firstChild.nodeValue=en?'\u2190 ':'\u2192 ';
+ var app=document.getElementById('app');if(!a){app.innerHTML='<div class="card" style="padding:30px;text-align:center;font-weight:800">'+t.nf+'</div>';return}
+ var title=en?a.en:a.ar,url=location.href,wa='https://wa.me/201507289509?text='+encodeURIComponent(t.msg+title+' '+url);
+ document.title=title+' | AXEL SHOP';
+ var more='';if(a.more.length){a.more.forEach(function(s){more+='<div class="it"><img src="'+s+'" alt="" loading="lazy"></div>'})}else{for(var i=0;i<2;i++)more+='<div class="ph">'+t.soon+'</div>'}
+ app.innerHTML='<div class="card"><div class="hero"><img src="'+(window.ACCIMG||'')+'" alt="'+title+'"><span class="lv">LV '+a.lv+'</span></div><div class="info"><div><h1>'+title+'</h1><div class="tags"><span class="tag">'+(en?a.te:a.ta)+'</span><span class="tag">'+t.lvl+' '+a.lv+'</span></div></div><div class="price"><small>'+t.px+'</small>'+money()+'<div class="cur"><button data-c="EGP" class="'+(CUR=='EGP'?'on':'')+'">'+t.egp+'</button><button data-c="USD" class="'+(CUR=='USD'?'on':'')+'">$</button></div></div><div class="act"><a class="wa" href="'+wa+'" target="_blank" rel="noopener">'+t.wa+'</a><span class="note">'+t.note+'</span></div></div></div><h2>'+t.more+'</h2><div class="gal">'+more+'</div>'}
+document.getElementById('lg').onclick=function(){L=L=='ar'?'en':'ar';localStorage.setItem('axellang2',L);draw()};
+document.addEventListener('click',function(e){var b=e.target.closest('.cur button');if(b){CUR=b.dataset.c;localStorage.setItem('axelcur',CUR);draw();return}var i=e.target.closest('.hero img,.gal .it img');if(i){var l=document.getElementById('lb');l.firstChild.src=i.src;l.classList.add('on')}else if(e.target.closest('#lb'))document.getElementById('lb').classList.remove('on')});
+document.addEventListener('keydown',function(e){if(e.key=='Escape')document.getElementById('lb').classList.remove('on')});
+draw();
+(function(){function ok(r){return typeof r=='number'&&r>=30&&r<=150}var u=['https://raw.githubusercontent.com/axelshop-eg/axelshop-eg.github.io/main/rate.json','rate.json'],i=0;function go(){if(i>=u.length)return;fetch(u[i++]+'?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(j){if(ok(+j.rate)){if(+j.rate!==RATE){RATE=+j.rate;draw()}}else go()}).catch(go)}go()})();
+</script></body></html>
