@@ -177,10 +177,10 @@ html{scroll-behavior:smooth}
 @media(max-width:560px){.mb{width:40px;height:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important;animation-duration:.01ms!important}.js .rv{opacity:1;transform:none}}
 </style>
-<style id="fl">
-.js .acc.fi{opacity:0;transform:perspective(900px) rotateY(-80deg) translateY(24px) scale(.94);transform-origin:50% 60%;backface-visibility:hidden;will-change:transform,opacity}
-.js .acc.fi.go{opacity:1;transform:perspective(900px) rotateY(0) translateY(0) scale(1);transition:opacity .45s ease var(--d,0ms),transform .7s cubic-bezier(.2,.9,.25,1.05) var(--d,0ms)}
-@media(prefers-reduced-motion:reduce){.js .acc.fi{opacity:1;transform:none}}
+<style id="flipcss">
+.js .acc.fi{opacity:0;transform:perspective(800px) rotateY(-90deg) translateY(30px) scale(.9);transform-origin:50% 60%;backface-visibility:hidden;will-change:transform,opacity}
+.js .acc.fi.go{opacity:1;transform:perspective(800px) rotateY(0) translateY(0) scale(1);transition:opacity .5s ease var(--d,0ms),transform .8s cubic-bezier(.2,.9,.25,1.05) var(--d,0ms)}
+@media(prefers-reduced-motion:reduce){.js .acc.fi{transform:perspective(800px) rotateY(-25deg) scale(.97)}.js .acc.fi.go{transition:opacity .5s ease var(--d,0ms),transform .5s ease var(--d,0ms);transition-duration:.5s!important}}
 </style>
 </head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
@@ -317,11 +317,10 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 </script>
 <script>
 (function(){var d=document,g=d.getElementById('gr');if(!g||!('IntersectionObserver' in window))return;
-if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;io.unobserve(e);
-var i=[].indexOf.call(e.parentNode.children,e);e.style.setProperty('--d',(i%4)*70+'ms');
+var i=[].indexOf.call(e.parentNode.children,e);e.style.setProperty('--d',(i%4)*90+'ms');
 requestAnimationFrame(function(){e.classList.add('go')});
-setTimeout(function(){e.classList.remove('fi','go');e.style.removeProperty('--d')},1300+(i%4)*70)})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+setTimeout(function(){e.classList.remove('fi','go');e.style.removeProperty('--d')},1500+(i%4)*90)})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
 function arm(){g.querySelectorAll('.acc:not(.fi):not(.seen)').forEach(function(e){e.classList.add('fi','seen');io.observe(e)})}
 new MutationObserver(arm).observe(g,{childList:true});arm()})();
 </script>
