@@ -10,19 +10,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch Binance P2P USDT/EGP buy price
+      - name: Fetch Binance P2P USDT/EGP sell-tab best price
         run: |
           python3 - <<'PY'
           import json, urllib.request, statistics, datetime
-          body = {"fiat":"EGP","page":1,"rows":10,"tradeType":"BUY","asset":"USDT","countries":[],"proMerchantAds":False,"shieldMerchantAds":False,"publisherType":None,"payTypes":[],"classifies":["mass","profession"]}
+          body = {"fiat":"EGP","page":1,"rows":10,"tradeType":"SELL","asset":"USDT","countries":[],"proMerchantAds":False,"shieldMerchantAds":False,"publisherType":None,"payTypes":[],"classifies":["mass","profession"]}
           req = urllib.request.Request("https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search", data=json.dumps(body).encode(), headers={"Content-Type":"application/json","User-Agent":"Mozilla/5.0"})
           try:
               data = json.load(urllib.request.urlopen(req, timeout=30))["data"]
               prices = [float(x["adv"]["price"]) for x in data][:5]
-              rate = round(statistics.median(prices), 2)
+              med = statistics.median(prices)
+              rate = round(prices[0] if abs(prices[0]-med)/med < 0.015 else med, 2)
               if not (30 <= rate <= 150):
                   raise ValueError("rate out of range")
-              json.dump({"rate": rate, "source": "binance-p2p-buy-usdt-egp-median-top5", "updated": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")}, open("rate.json", "w"))
+              json.dump({"rate": rate, "source": "binance-p2p-sell-tab-usdt-egp-best-ad", "updated": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")}, open("rate.json", "w"))
               print("rate", rate)
           except Exception as e:
               print("fetch failed, keeping old rate:", e)
