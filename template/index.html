@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>قالب متجر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0809;--card:#151012;--ln:#3a1a26;--tx:#f6efe9;--mu:#b9a59f;--nb:#8a1c3e;--nb2:#5f1029;--pc:#ffad85;--pc2:#ff8f6b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Tajawal,Tahoma,sans-serif;background:var(--bg);color:var(--tx);line-height:1.55;background-image:radial-gradient(700px 340px at 50% -4%,rgba(138,28,62,.5),transparent),radial-gradient(500px 260px at 92% 18%,rgba(255,143,107,.10),transparent);background-repeat:no-repeat}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:auto;padding:0 18px}
+.top{background:#1b0f14;border-bottom:1px solid var(--ln);color:var(--pc);text-align:center;font-size:13px;font-weight:700;padding:6px 10px}
+header{position:sticky;top:0;z-index:20;background:rgba(10,8,9,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+.lm{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--nb),var(--nb2));border:1px solid var(--pc);display:grid;place-items:center}
+.lm i{width:12px;height:12px;border-radius:4px;background:var(--pc);display:block}
+.links{display:flex;gap:6px}.links a{padding:8px 14px;border-radius:10px;font-weight:700;color:var(--mu)}.links a:hover,.links a.on{background:linear-gradient(135deg,var(--nb),var(--nb2));color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 24px;border:0;border-radius:12px;font:800 16px Tajawal;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--nb),var(--nb2));box-shadow:0 8px 22px rgba(138,28,62,.5);white-space:nowrap;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.s{background:transparent;color:var(--pc);border:1.5px solid var(--pc);box-shadow:none}
+.btn.p{background:linear-gradient(135deg,var(--pc),var(--pc2));color:#2a0d16;box-shadow:0 8px 22px rgba(255,143,107,.3)}
+.hero{text-align:center;padding:64px 0 54px}
+.tag{display:inline-flex;gap:8px;align-items:center;padding:6px 18px;border-radius:99px;background:var(--card);border:1px solid var(--ln);color:var(--pc);font-weight:700;font-size:14px;margin-bottom:22px}
+h1{font-size:clamp(34px,5.4vw,60px);font-weight:800;line-height:1.25}
+h1 span{background:linear-gradient(135deg,var(--pc),var(--pc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);font-size:18px;margin:16px auto 26px;max-width:520px}
+.hb{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.stats{display:flex;justify-content:center;gap:48px;margin-top:40px;flex-wrap:wrap}
+.stats b{display:block;font-size:26px;font-weight:800;color:var(--pc)}.stats small{color:var(--mu);font-size:13px}
+section{padding:54px 0}
+h2{text-align:center;font-size:30px;font-weight:800}
+.sub{text-align:center;color:var(--mu);margin:6px 0 30px;font-size:15px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.cat{padding:26px 22px;text-align:center}
+.ic{width:52px;height:52px;border-radius:15px;margin:0 auto 14px;background:linear-gradient(135deg,var(--nb),var(--nb2));border:1px solid var(--pc);display:grid;place-items:center}
+.ic i{width:18px;height:18px;border-radius:5px;background:var(--pc);display:block}
+.cat h3{font-size:20px}.cat p{color:var(--mu);font-size:14px;margin:6px 0 16px}.cat .btn{width:100%}
+.chs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.fc{padding:8px 18px;border-radius:99px;background:var(--card);border:1.5px solid #4a2230;color:var(--tx);font:700 14px Tajawal;cursor:pointer}
+.fc.on{background:linear-gradient(135deg,var(--pc),var(--pc2));color:#2a0d16;border-color:transparent}
+.acc{overflow:hidden;display:flex;flex-direction:column}
+.ph{position:relative;aspect-ratio:4/3;display:grid;place-items:center;color:var(--mu);font-size:13px;background:repeating-linear-gradient(45deg,rgba(138,28,62,.2) 0 12px,rgba(138,28,62,.08) 12px 24px);border-bottom:1px solid var(--ln)}
+.bd{position:absolute;top:10px;left:10px;background:linear-gradient(135deg,var(--pc),var(--pc2));color:#2a0d16;font-weight:800;font-size:12px;padding:2px 12px;border-radius:99px}
+.ab{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.ab h4{font-size:16px;margin-bottom:8px}
+.ab ul{list-style:none;padding:0;color:var(--mu);font-size:13px;display:grid;gap:3px}.ab li:before{content:"✓ ";color:var(--pc)}
+.pr{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:14px}
+.pr b{font-size:21px;color:var(--pc);font-weight:800}.pr .btn{padding:8px 18px;font-size:14px}
+.alt{background:#0f0b0c;border-block:1px solid var(--ln)}
+.step{padding:24px 18px;text-align:center}
+.step .n{width:46px;height:46px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(135deg,var(--nb),var(--nb2));border:1px solid var(--pc);display:grid;place-items:center;font-weight:800;color:var(--pc)}
+.step h4{font-size:17px}.step p{color:var(--mu);font-size:13px;margin-top:4px}
+.why{padding:20px 18px;display:flex;gap:14px;align-items:center}
+.why .si{flex:none;width:44px;height:44px;border-radius:13px;background:#241419;border:1px solid var(--ln);display:grid;place-items:center}.why .si i{width:14px;height:14px;border-radius:4px;background:var(--pc);display:block}
+.why b{font-size:16px}.why p{color:var(--mu);font-size:13px}
+footer{border-top:1px solid var(--ln);background:#070506;padding:30px 0;color:var(--mu);font-size:14px;text-align:center}
+.wa{position:fixed;left:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;font-weight:800;padding:12px 22px;border-radius:99px;box-shadow:0 10px 26px rgba(37,211,102,.35)}
+@media(max-width:860px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.links{display:none}}
+@media(max-width:480px){.g4{gap:10px}.ab{padding:10px}.pr b{font-size:17px}.pr .btn{padding:7px 12px}}
+</style></head><body>
+<div class="top">شحن آمن ومضمون للحسابات والجواهر مع تسليم فوري</div>
+<header><div class="wrap nav"><a class="logo" href="#"><span class="lm"><i></i></span>اسم المتجر</a><nav class="links"><a class="on" href="#">الرئيسية</a><a href="#cats">الأقسام</a><a href="#accs">الحسابات</a><a href="#how">كيف تشتري</a><a href="#why">آراء العملاء</a></nav><a class="btn" href="#">تواصل واتساب</a></div></header>
+<div class="wrap hero"><span class="tag">★ متجر حسابات فري فاير</span><h1>اشتري <span>حساب فري فاير</span><br>بثقة وتسليم فوري</h1><p>حسابات مفحوصة بصور وأسعار واضحة، وضمان استرجاع، وتواصل مباشر مع البائع.</p><div class="hb"><a class="btn" href="#accs">تصفح الحسابات ↓</a><a class="btn s" href="#">بيع حسابك</a></div><div class="stats"><div><b>500+</b><small>حساب اتباع</small></div><div><b>300+</b><small>عميل سعيد</small></div><div><b>24/7</b><small>دعم واتساب</small></div></div></div>
+<section id="cats"><div class="wrap"><h2>الأقسام</h2><p class="sub">اختار القسم اللي محتاجه</p><div class="g3">
+<div class="box cat"><div class="ic"><i></i></div><h3>حسابات فري فاير</h3><p>حسابات مميزة بكل التفاصيل والصور</p><a class="btn" href="#accs">دخول القسم</a></div>
+<div class="box cat"><div class="ic"><i></i></div><h3>شحن جواهر</h3><p>شحن جواهر كامل والسريع وبعد</p><a class="btn" href="#">دخول القسم</a></div>
+<div class="box cat"><div class="ic"><i></i></div><h3>كلاتات للبيع</h3><p>كلات بمستوى عالي وعدد كبير</p><a class="btn" href="#">دخول القسم</a></div></div></div></section>
+<section id="accs" class="alt"><div class="wrap"><h2>حسابات فري فاير المعروضة</h2><p class="sub">كل حساب بتفاصيله وسعره</p>
+<div class="chs"><button class="fc on">الكل</button><button class="fc">أسلحة إيفو</button><button class="fc">حسابات قديمة</button><button class="fc">اقتصادية</button></div>
+<div class="g4" id="gr"></div></div></section>
+<section id="how"><div class="wrap"><h2>كيف تشتري؟</h2><p class="sub">ثلاث خطوات بسيطة</p><div class="g3">
+<div class="box step"><div class="n">1</div><h4>اختار الحساب</h4><p>تصفح الحسابات واختار اللي يعجبك</p></div>
+<div class="box step"><div class="n">2</div><h4>كلمنا واتساب</h4><p>اتفق على الدفع وتفاصيل التسليم</p></div>
+<div class="box step"><div class="n">3</div><h4>استلم حسابك</h4><p>تسليم فوري وتأكيد بيانات الدخول</p></div></div></div></section>
+<section id="why" class="alt"><div class="wrap"><h2>ليه تشتري من عندنا؟</h2><p class="sub">كل اللي تحتاجه لشراء بثقة</p><div class="g3">
+<div class="box why"><span class="si"><i></i></span><div><b>تسليم فوري</b><p>استلم الحساب بعد تأكيد الدفع مباشرة</p></div></div>
+<div class="box why"><span class="si"><i></i></span><div><b>ضمان استرجاع</b><p>حقك محفوظ لو في أي مشكلة بالحساب</p></div></div>
+<div class="box why"><span class="si"><i></i></span><div><b>طرق دفع متعددة</b><p>فودافون كاش، تحويل بنكي، والمزيد</p></div></div>
+<div class="box why"><span class="si"><i></i></span><div><b>صور حقيقية</b><p>صور حقيقية لكل حساب قبل الشراء</p></div></div>
+<div class="box why"><span class="si"><i></i></span><div><b>أمان كامل</b><p>بياناتك وحسابك في أمان تام</p></div></div>
+<div class="box why"><span class="si"><i></i></span><div><b>دعم مستمر</b><p>فريق دعم جاهز لمساعدتك</p></div></div></div></div></section>
+<footer><div class="wrap">اسم المتجر</div></footer>
+<a class="wa" href="#">واتساب</a>
+<script>
+var D=[["حساب ليفل 70 - إيفو كامل","1200","ليفل 70|سنة 2019|سلاح إيفو كامل|رتب هيروك"],["حساب قديم موسم 3","2500","ليفل 85|شخصيات متعددة|سكنات نادرة"],["حساب اقتصادي ليفل 55","250","ليفل 55|شخصيات متعددة|سكنات ريفلز"],["حساب ليفل 80 - مميز","1800","ليفل 80|رتب هيروك|جواهر داخل الحساب"],["حساب كوزمتك نادر","3200","ليفل 90|حقائب مميزة|رتب نادرة"],["حساب بداية ليفل 40","150","ليفل 40|شخصيات أساسية|سعر اقتصادي"],["حساب ليفل 85 - إيفو","900","ليفل 85|3 أسلحة إيفو|بطاقة مميزة"],["حساب أرشيف قديم","2000","سنة 2018|رتب سابقة|حزم نادرة"]];
+document.getElementById('gr').innerHTML=D.map(function(d){return '<div class="box acc"><div class="ph">صورة الحساب<span class="bd">متاح</span></div><div class="ab"><h4>'+d[0]+'</h4><ul>'+d[2].split('|').map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="pr"><b>'+d[1]+' ج</b><a class="btn" href="#">اشتري</a></div></div></div>'}).join('');
+document.querySelectorAll('.fc').forEach(function(b){b.onclick=function(){document.querySelectorAll('.fc').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}});
+</script></body></html>
